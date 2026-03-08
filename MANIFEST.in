@@ -1,0 +1,3 @@
+include LICENSE
+recursive-include tcms_artifact_browser/templates *.html
+recursive-include tcms_artifact_browser/static *.js *.css
